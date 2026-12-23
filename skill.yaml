@@ -1,0 +1,7 @@
+name: story_outline
+version: 0.1.0
+trigger: 帮我写故事大纲
+description: 故事大纲——把一个灵感扩成能写下去的故事大纲：核心冲突、人物弧光、三幕/起承转合结构、章节节拍与伏笔回收。适用于短篇、网文长篇、短剧、剧本杀等叙事创作，先立骨架再填血肉。
+language: zh-CN
+license: MIT
+author: oaze-aigc
